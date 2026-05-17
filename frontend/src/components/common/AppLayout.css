@@ -1,0 +1,14 @@
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+.app-main {
+  margin-left: var(--sidebar-w);
+  flex: 1;
+  min-height: 100vh;
+  background: var(--surface-2);
+  overflow-x: hidden;
+}
+@media (max-width: 768px) {
+  .app-main { margin-left: 0; }
+}

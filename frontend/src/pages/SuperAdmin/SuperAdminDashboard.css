@@ -1,0 +1,78 @@
+.sa-header { margin-bottom: 24px; }
+
+.sa-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--rose);
+  background: var(--rose-light);
+  border: 1px solid rgba(192,57,43,0.2);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.sa-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 24px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0;
+}
+.sa-tab {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  transition: all 0.15s;
+  text-transform: capitalize;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+}
+.sa-tab:hover { color: var(--text-primary); background: var(--surface-3); }
+.sa-tab.active {
+  color: var(--navy-700);
+  border-bottom-color: var(--navy-700);
+  background: var(--surface);
+  font-weight: 600;
+}
+
+.sa-stat-primary { border-left: 3px solid var(--navy-500); }
+
+.sa-charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+@media (max-width: 860px) { .sa-charts-grid { grid-template-columns: 1fr; } }
+
+.sa-chart-card { padding: 20px; }
+.sa-inv-summary { overflow: hidden; }
+
+.sa-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sa-section-title { font-size: 16px; font-weight: 600; color: var(--text-primary); }
+
+.sa-role-pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+.sa-role-beneficiary { background: var(--gold-50);    color: var(--gold-700); }
+.sa-role-officer     { background: var(--navy-50);    color: var(--navy-600); }
+.sa-role-admin       { background: var(--rose-light); color: var(--rose); }

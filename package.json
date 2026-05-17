@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "cd": "^0.3.3",
+    "ration-platform-backend": "file:backend"
+  }
+}
